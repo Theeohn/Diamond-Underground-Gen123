@@ -1,0 +1,15 @@
+{
+  "id": "diamond_underground_firered",
+  "name": "Diamond Underground - FireRed",
+  "version": "0.3.18",
+  "author": "Local Underground port",
+  "description": "Buy Diamond Digging once for 500 at a PokeMart. Use this Key Item to save and enter the Underground; leaving returns to your entry location. Original Diamond scenery with your FireRed player sprite.",
+  "games": ["firered"],
+  "entry": "main.lua",
+  "api": 2,
+  "profile": "content",
+  "category": "Gameplay",
+  "priority": 190,
+  "conflicts": ["dungeon_delvers_firered", "dungeon_delvers"],
+  "permissions": ["engine_internals"]
+}
